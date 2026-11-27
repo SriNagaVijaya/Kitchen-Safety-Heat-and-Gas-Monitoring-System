@@ -358,6 +358,18 @@ Use certified safety detectors, appropriate installation practices, and proper v
 
 ---
 
+## Project By
+
+Sri Naga Vijaya Garapati
+
+B.Tech – Electronics and Communication Engineering
+
+Vector India Mini Project
+
+Embedded Systems | LPC2129
+
+---
+
 <div align="center">
 
 **Embedded C | ARM7 | ADC | Sensors | RTC | LCD | Keypad | Interrupts**
