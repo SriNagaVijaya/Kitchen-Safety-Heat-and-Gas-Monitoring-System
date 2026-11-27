@@ -1,13 +1,24 @@
-void delay_us(unsigned int dlyus)
+//delay.c
+
+void delay_us(unsigned int tdly)
 {
-	for(dlyus*=12; dlyus>0; dlyus--);
+    // Convert microseconds into loop count
+    tdly *= 12;
+    // Wait until loop completes
+    while(tdly--);
 }
-void delay_ms(unsigned int dlyms)
+void delay_ms(unsigned int tdly)
 {
-	for(dlyms*=12000; dlyms>0; dlyms--);
+    // Convert milliseconds into loop count
+    tdly *= 12000;
+    // Wait until loop completes
+    while(tdly--);
 }
-void delay_s(unsigned int dlys)
+void delay_s(unsigned int tdly)
 {
-	for(dlys*=12000000; dlys>0; dlys--);
+    // Convert seconds into loop count
+    tdly *= 12000000;
+    // Wait until loop completes
+    while(tdly--);
 }
 
